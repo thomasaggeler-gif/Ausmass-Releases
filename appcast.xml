@@ -6,6 +6,14 @@
     <description>Updates für Ausmass</description>
     <language>de</language>
         <item>
+            <title>Version 1.0.89</title>
+            <pubDate>Mon, 16 Nov 2026 14:35:11 +0100</pubDate>
+            <sparkle:version>91</sparkle:version>
+            <sparkle:shortVersionString>1.0.89</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass-1.0.89.zip" length="7049169" type="application/octet-stream" sparkle:edSignature="Hw7S8HlwI/GFkYU/01QYU+pWzKE/JKDvFI7yUyv+CNnJSMWjOZZ6pEcTGXOVu1fog2iKIAu9Nqep67AMTMTdDg=="/>
+        </item>
+        <item>
             <title>Version 1.0.88</title>
             <pubDate>Mon, 16 Nov 2026 11:55:48 +0100</pubDate>
             <sparkle:version>90</sparkle:version>
