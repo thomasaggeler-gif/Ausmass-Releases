@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.2</title>
+            <pubDate>Mon, 30 Nov 2026 15:21:53 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Stockwerke lassen sich im Fenster «Stockwerke» mit der Maus an die richtige Stelle ziehen, statt mit den Pfeilen. ⌘Z nimmt es zurück.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.2.zip" length="7456584" type="application/octet-stream" sparkle:edSignature="f2GPIfU/uXmf08zn9UnCKhBFgSsRcmKbmxLr5ImZM+2FnzWj8VDkjy2yum2UiiH0LqsRvRCZdI3ZGMePh4MeCw=="/>
+        </item>
+        <item>
             <title>Version 2.0.1</title>
             <pubDate>Mon, 30 Nov 2026 15:17:12 +0100</pubDate>
             <sparkle:version>10</sparkle:version>
