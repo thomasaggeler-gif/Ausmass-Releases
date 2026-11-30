@@ -6,6 +6,15 @@
     <description>Updates für Ausmass</description>
     <language>de</language>
         <item>
+            <title>Version 1.0.101</title>
+            <pubDate>Mon, 30 Nov 2026 15:24:23 +0100</pubDate>
+            <sparkle:version>103</sparkle:version>
+            <sparkle:shortVersionString>1.0.101</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Stockwerke lassen sich im Fenster «Stockwerke» mit der Maus an die richtige Stelle ziehen, statt mit den Pfeilen. ⌘Z nimmt es zurück.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass-1.0.101.zip" length="7267293" type="application/octet-stream" sparkle:edSignature="mWGQSEuxg+d7CzMG1JU2bBRu0sHfmLZRiqxHNZJfUsrwfijgqQemHGmhn0QgdFauYvqAmzbgR65V/J+uWcH/Dg=="/>
+        </item>
+        <item>
             <title>Version 1.0.100</title>
             <pubDate>Mon, 30 Nov 2026 15:19:16 +0100</pubDate>
             <sparkle:version>102</sparkle:version>
