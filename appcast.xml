@@ -6,6 +6,15 @@
     <description>Updates für Ausmass</description>
     <language>de</language>
         <item>
+            <title>Version 1.0.100</title>
+            <pubDate>Mon, 30 Nov 2026 15:19:16 +0100</pubDate>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>1.0.100</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Neu: Unter «Seiten ordnen» lässt sich eine Planseite mit «Entfernen» aus dem Projekt nehmen. Ihre Ausmasse und Hilfslinien gehen mit, die übrigen Seiten rücken nach. Vorher kommt eine Rückfrage, ⌘Z holt alles zurück.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass-1.0.100.zip" length="7258392" type="application/octet-stream" sparkle:edSignature="uamJCQSwMVWkUOMRUqh/H25Md/4x+3VgFJZHnd/hljnvgVzfywjGhCWeH1aY7Fh0ZQmYaxUkfLfM7c7/jOjcAA=="/>
+        </item>
+        <item>
             <title>Version 1.0.99</title>
             <pubDate>Fri, 27 Nov 2026 17:05:40 +0100</pubDate>
             <sparkle:version>101</sparkle:version>
