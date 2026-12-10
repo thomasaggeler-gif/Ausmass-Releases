@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.9</title>
+            <pubDate>Thu, 10 Dec 2026 19:28:16 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>2.0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Auf kleinen Bildschirmen wie dem 13-Zoll-Laptop springt der Plan beim Zeichnen nicht mehr hin und her. Der Hinweis («Klicke den nächsten Punkt …») schwebt jetzt oben über dem Plan, statt die Planfläche bei jedem Klick zu verkleinern.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.9.zip" length="7632662" type="application/octet-stream" sparkle:edSignature="I0pyz+iNarkJYjPO2DGE5D/YzXNPkZZGvj0sfWez18k4I4ZL2QQQXDs0EbZYGNrrzHPZu+ej1c5GNAwQJkuIAA=="/>
+        </item>
+        <item>
             <title>Version 2.0.8</title>
             <pubDate>Thu, 10 Dec 2026 17:49:17 +0100</pubDate>
             <sparkle:version>17</sparkle:version>
