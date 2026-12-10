@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.10</title>
+            <pubDate>Thu, 10 Dec 2026 20:02:34 +0100</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Beim Exportieren mit «Übersicht und alle Messungen» wählst du neu, wie die einzelnen Messungen gegliedert sind: «Nach Arbeit» zeigt alle Ausmasse einer Arbeit beisammen (z. B. alle «Anstrich Wand»), darunter jeweils das Total. «Nach Bauteil» zeigt sie je Wand, Decke oder Boden wie in der Tabelle. Vorgewählt ist, was in der Tabelle gerade eingestellt ist.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.10.zip" length="7657013" type="application/octet-stream" sparkle:edSignature="1LKCbY1fOvwmlFOJbjgEXCpDZDlR5RXNzvbWv9+jMi6KxKtdcKySz7D3zsr26zxfrgo6Nt5kphGGoB5ykBEiDg=="/>
+        </item>
+        <item>
             <title>Version 2.0.9</title>
             <pubDate>Thu, 10 Dec 2026 19:28:16 +0100</pubDate>
             <sparkle:version>18</sparkle:version>
