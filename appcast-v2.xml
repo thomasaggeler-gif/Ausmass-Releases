@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.25</title>
+            <pubDate>Fri, 11 Dec 2026 22:44:16 +0100</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>2.0.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Neu: Gattungen. Eine Gruppe (z. B. Maler) lässt sich mit allen Kategorien und den passenden Bauteiltypen als Gattung speichern: in der Seitenleiste beim Gruppennamen das Symbol «Speichern» klicken. In einem anderen Projekt holst du sie unter «Gattungen einfügen…» unten in der Seitenleiste wieder herein. Gibt es eine Kategorie schon, warnt die App und fügt auf Wunsch nur die fehlenden ein, Bestehendes bleibt unverändert. Den Ordner für die Gattungen wählst du selbst («Ordner…»), z. B. in OneDrive, damit Laptop und Büro dieselben nutzen.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.25.zip" length="8267558" type="application/octet-stream" sparkle:edSignature="169KZz7veWTSkl54cjU3iqK9sZTkUIgnqNAtXHwy6/Vep4Q9rgG7IKXr8YTzOAsf5OpQzuIsIfiyunl/Sa0jBA=="/>
+        </item>
+        <item>
             <title>Version 2.0.24</title>
             <pubDate>Fri, 11 Dec 2026 22:31:06 +0100</pubDate>
             <sparkle:version>33</sparkle:version>
