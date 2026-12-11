@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.22</title>
+            <pubDate>Fri, 11 Dec 2026 22:18:07 +0100</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Mehrere Bauteile auf einmal einem Typ zuweisen: Wände (oder Decken, Böden) mit ⌘ markieren oder einen Rahmen darum ziehen, dann Rechtsklick › «Bauteilen Typ zuweisen» und den Typ wählen. Die Bauteile bekommen die Nummern des neuen Typs in der bisherigen Reihenfolge (z. B. WU1, WU2 …). Geht auch in der Tabelle über Rechtsklick. ⌘Z nimmt alles auf einmal zurück.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.22.zip" length="8019586" type="application/octet-stream" sparkle:edSignature="81Gy6YFK5N5sgAsB+hQ9JR/jXFlFXKo5XhShkN/967ohSd5AYyBmauVJVvdMdBeTSCuSMbyyIPI7TUR381hYAA=="/>
+        </item>
+        <item>
             <title>Version 2.0.21</title>
             <pubDate>Fri, 11 Dec 2026 22:06:10 +0100</pubDate>
             <sparkle:version>30</sparkle:version>
