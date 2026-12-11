@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.30</title>
+            <pubDate>Sat, 12 Dec 2026 00:01:29 +0100</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>2.0.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Die Info-Karte erscheint nur noch, wenn du ein Ausmass anklickst (im Plan mit «Auswählen» oder in der Tabelle). Nach dem Zeichnen und Quittieren bleibt sie zu. Die Karte hat einen deckenden Hintergrund und ist besser lesbar.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.30.zip" length="8329344" type="application/octet-stream" sparkle:edSignature="8ZvMn4hpybiQAomtOgHNPzvfHX8RWdFfctA9LLXd4SVYSNCBfvNCAdq9XaxdB8rCtxiXm8zbt+JWxoI2OpGUCg=="/>
+        </item>
+        <item>
             <title>Version 2.0.29</title>
             <pubDate>Fri, 11 Dec 2026 23:55:19 +0100</pubDate>
             <sparkle:version>38</sparkle:version>
