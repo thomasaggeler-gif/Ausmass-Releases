@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.29</title>
+            <pubDate>Fri, 11 Dec 2026 23:55:19 +0100</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>2.0.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Im Fenster «Arbeiten» steht neben «Neuer Typ…» neu «Typen verwalten…». Damit öffnest du direkt die Liste der Bauteiltypen und kannst Typen umbenennen, löschen oder ihr Kürzel ändern.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.29.zip" length="8321087" type="application/octet-stream" sparkle:edSignature="UZc/K1C1gVgt5foXGKkdMtDcJ1TIElKPqhECclzXPwE/byHMRmyw8rC3F0DdO1A/1nYBOQtOor78jAQM9MyLAA=="/>
+        </item>
+        <item>
             <title>Version 2.0.28</title>
             <pubDate>Fri, 11 Dec 2026 23:34:23 +0100</pubDate>
             <sparkle:version>37</sparkle:version>
