@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.21</title>
+            <pubDate>Fri, 11 Dec 2026 22:06:10 +0100</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Im Fenster «Kürzel und Typen» zeigt die Vorschau jetzt bei jedem Typ die richtige Nummer (WN1 für eine Wand, DN1 für eine Decke). Steht vor dem Namen eines Typs nochmals «Wand», «Decke» oder «Boden», nimmt die App es beim Übernehmen weg, damit nirgends «Wand Wand Nasszellen» steht.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.21.zip" length="7986804" type="application/octet-stream" sparkle:edSignature="N+0xRMjOK9E2eUYhyw/VMABeW6gKTmPrmxpYAFPNS+c6iq8MwlVagUBBRiRCQacOIT0aKSj7haeVj5BRmU/DCA=="/>
+        </item>
+        <item>
             <title>Version 2.0.20</title>
             <pubDate>Fri, 11 Dec 2026 21:34:51 +0100</pubDate>
             <sparkle:version>29</sparkle:version>
