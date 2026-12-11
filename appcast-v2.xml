@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.24</title>
+            <pubDate>Fri, 11 Dec 2026 22:31:06 +0100</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>2.0.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Neu: Info-Karte. Klickst du ein Ausmass an, zeigt unten rechts über dem Plan eine Karte, worum es sich handelt: Nummer, Typ, Stockwerk, Länge und Höhe, bei einem Bauteil alle Arbeiten mit ihrer Menge, dazu Abzüge und Laibungen. Aus der Karte heraus lassen sich die Arbeiten bearbeiten und der Typ wechseln. Die Karte lässt sich mit der Maus verschieben und unter Darstellung › Info-Karte aus- und einblenden.</p><p>In der Tabelle «Nach Bauteil» steht wieder ein Knopf zum Klappen: «Alle zuklappen», solange etwas aufgeklappt ist, sonst «Alle aufklappen». Die Seitenleiste ragt auf kleinen Bildschirmen nicht mehr über Plan und Tabelle.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.24.zip" length="8136904" type="application/octet-stream" sparkle:edSignature="eeG2qEdYFnWqHmRY9W8Qo4zTm4GXPPp9HS+PHiP+7AhMiCO2g9aj9e1mbUjMimgkFldEcLliDgJvAzEPill6Cw=="/>
+        </item>
+        <item>
             <title>Version 2.0.23</title>
             <pubDate>Fri, 11 Dec 2026 22:20:43 +0100</pubDate>
             <sparkle:version>32</sparkle:version>
