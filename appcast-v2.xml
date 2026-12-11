@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.28</title>
+            <pubDate>Fri, 11 Dec 2026 23:34:23 +0100</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>2.0.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Auf kleinen Bildschirmen wird die Seitenleiste nicht mehr links abgeschnitten, wenn du sie breiter ziehst. Reicht der Platz für die Leisten über dem Plan nicht, lassen sie sich mit zwei Fingern seitlich schieben.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.28.zip" length="8314699" type="application/octet-stream" sparkle:edSignature="zr5KTXymiG51OCcHTRoKrXeMeXKsGkDkEX2qSTlNwIdIr532WVgvdKwRGPmo0AxJ1zqesk0VJNBX+qd8He50AA=="/>
+        </item>
+        <item>
             <title>Version 2.0.27</title>
             <pubDate>Fri, 11 Dec 2026 23:19:26 +0100</pubDate>
             <sparkle:version>36</sparkle:version>
