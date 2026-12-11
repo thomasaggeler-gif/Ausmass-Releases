@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.27</title>
+            <pubDate>Fri, 11 Dec 2026 23:19:26 +0100</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Ein neues Projekt startet leer, ohne die Standard-Kategorien Länge, Fläche, Wand, Abzug und Laibung. Du fügst links unter «Kategorien» deine Gattungen ein (z. B. Maler, Gipser) oder legst Kategorien an. Bestehende Projekte bleiben, wie sie sind.</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.27.zip" length="8282184" type="application/octet-stream" sparkle:edSignature="zs4SEz4V7r4ki9srlcDPqwIn+F2WWClk1kuGqXlUjm0ujbW4yvxoYhpYYNrMct3O0u9jWi1fJRVc4Lk7Hmr6BQ=="/>
+        </item>
+        <item>
             <title>Version 2.0.26</title>
             <pubDate>Fri, 11 Dec 2026 23:15:04 +0100</pubDate>
             <sparkle:version>35</sparkle:version>
