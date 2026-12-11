@@ -3,6 +3,14 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.17</title>
+            <pubDate>Fri, 11 Dec 2026 11:36:41 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>2.0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.17.zip" length="7654867" type="application/octet-stream" sparkle:edSignature="oHohBy7wFc7wS4jC/Z0MFGBBtSDMDSvCuQQ5VrRi6YFXSftiR17OlkHyKDFsV37H62cs1BKalGr0DK770ox2Bw=="/>
+        </item>
+        <item>
             <title>Version 2.0.16</title>
             <pubDate>Fri, 11 Dec 2026 11:20:16 +0100</pubDate>
             <sparkle:version>25</sparkle:version>
