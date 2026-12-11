@@ -3,6 +3,15 @@
     <channel>
         <title>Ausmass 2</title>
         <item>
+            <title>Version 2.0.19</title>
+            <pubDate>Fri, 11 Dec 2026 21:19:46 +0100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>2.0.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Neu: Bauteiltypen. Wände, Decken und Böden lassen sich in Typen trennen, z. B. «Wand Wohnung», «Wand Nasszelle», «Wand Keller». Der Typ steht in der Nummer (WN1, WK1), jeder Typ zählt für sich und merkt sich seine Arbeiten. Den Typ wählst du in der Zeichenleiste neben der Kategorie oder im Fenster «Arbeiten», dort legst du mit «Neuer Typ…» auch gleich einen an. Verwalten unter «Mehr › Kürzel und Typen…» an der Tabelle.</p><p>Die Übersicht im Export zeigt unter jeder Arbeit die Aufteilung nach Typ («davon Nasszelle»). Im Knopf «Anzeigen» der Tabelle lassen sich Typen ein- und ausblenden.</p><p>Aufgeräumt: Oben gibt es einen Knopf «Öffnen» für Projekt und PDF-Plan. «Nach Updates suchen» steht im Programm-Menü. «Nummern neu ordnen» und «Löschen» stehen im Rechtsklick-Menü des Plans, Löschen geht weiter mit der Löschtaste. An der Tabelle liegen Aufklappen, Zuklappen und Kürzel im Menü «Mehr». Exportiert wird nur noch über «Exportieren…».</p>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/thomasaggeler-gif/Ausmass-Releases/main/Ausmass2-2.0.19.zip" length="7976297" type="application/octet-stream" sparkle:edSignature="14rPvZWrwPB8TU5XIClH4U9Kp7/jluyY85xPwviwwe5wQspm8cAmB8JeufZZ3vqyCsEDNLVuG336dz22dJssCg=="/>
+        </item>
+        <item>
             <title>Version 2.0.18</title>
             <pubDate>Fri, 11 Dec 2026 13:54:39 +0100</pubDate>
             <sparkle:version>27</sparkle:version>
